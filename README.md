@@ -1,0 +1,1 @@
+# guildcro2-assets
